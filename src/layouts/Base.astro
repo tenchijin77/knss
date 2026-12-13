@@ -69,8 +69,9 @@ const year = new Date().getFullYear();
         <details class="mobile-nav">
           <summary aria-label="Menu">Menu</summary>
           <ul>
-            <li><a href="/">Home</a></li>
-            {nav.map((n) => <li><a href={n.href}>{n.label}</a></li>)}
+            <li><a href="/" aria-current={path === "/" ? "page" : undefined}>Home</a></li>
+            {nav.map((n) => <li><a href={n.href} aria-current={path.startsWith(n.href) ? "page" : undefined}>{n.label}</a></li>)}
+            {site.links.discord && <li><a href={site.links.discord} rel="noopener">Discord</a></li>}
           </ul>
         </details>
       </div>

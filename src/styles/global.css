@@ -139,6 +139,7 @@ p { margin: 0 0 1em; max-width: 68ch; }
   background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); min-width: 210px;
 }
 .mobile-nav a { display: block; padding: 10px 12px; color: var(--ink); text-decoration: none; font-family: var(--serif); font-size: 1.1rem; }
+.mobile-nav a[aria-current="page"] { color: #8fe3dc; }
 @media (max-width: 980px) {
   .site-header nav { display: none; }
   .mobile-nav { display: block; }
