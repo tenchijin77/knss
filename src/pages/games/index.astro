@@ -24,7 +24,7 @@ import holCapsule from "../../assets/hol/main_capsule_1232x706.png";
       </article>
 
       <article class="panel game">
-        <a href="/games/aldenexia-lightfall/" class="alden-pic"><Image src={aldenImg} alt="Aldenexia: Lightfall, a warrior and a caster take on a gold dragon on Sunspire Peaks" widths={[640, 1280]} sizes="(max-width: 900px) 100vw, 600px" /></a>
+        <a href="/games/aldenexia-lightfall/"><Image src={aldenImg} alt="Aldenexia: Lightfall, a warrior and a caster take on a gold dragon on Sunspire Peaks" widths={[640, 1280]} sizes="(max-width: 900px) 100vw, 600px" /></a>
         <div class="body">
           <div class="tags"><span class="tag mg">RPG</span><span class="tag">Multiplayer</span><span class="tag">In development</span></div>
           <h2><a href="/games/aldenexia-lightfall/">Aldenexia: Lightfall</a></h2>
@@ -38,8 +38,7 @@ import holCapsule from "../../assets/hol/main_capsule_1232x706.png";
 
 <style>
   .game { display: grid; grid-template-columns: 1.1fr 1fr; overflow: hidden; margin-bottom: 28px; }
-  .game > a :global(img) { width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated; }
-  .game > a.alden-pic :global(img) { image-rendering: auto; }
+  .game > a :global(img) { width: 100%; height: 100%; object-fit: cover; }
   .body { padding: 32px; align-self: center; }
   .body h2 a { color: var(--ink); text-decoration: none; }
   .body h2 a:hover { color: var(--cy); }
