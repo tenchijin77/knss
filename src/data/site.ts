@@ -9,8 +9,10 @@ export const site = {
   links: {
     steamHol: "",
     itchHol: "https://tenchijin.itch.io/heroes-of-lumora",
-    youtube: "",
+    youtube: "https://www.youtube.com/@KuroNekoSamaDev",
     discord: "https://discord.gg/YAW5sPf8jW",
+    x: "https://x.com/KuroNekoSamaDev",
+    facebook: "https://www.facebook.com/KuroNekoSamaDev",
   },
 };
 

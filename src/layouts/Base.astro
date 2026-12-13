@@ -23,6 +23,7 @@ const org = {
   name: site.name,
   url: site.url,
   logo: `${site.url}/icon-192.png`,
+  sameAs: [site.links.discord, site.links.youtube, site.links.x, site.links.facebook, "https://tenchijin.itch.io/"].filter(Boolean),
   founder: { "@type": "Person", name: "Ross" },
   email: site.email,
 };
@@ -86,21 +87,34 @@ const year = new Date().getFullYear();
             <Image src={markImg} alt="" width={160} />
             <p style="margin-top:12px">Indie games and books.</p>
           </div>
-          <ul>
-            <li><h4>Games</h4></li>
-            <li><a href="/games/heroes-of-lumora/">Heroes of Lumora</a></li>
-            <li><a href="/games/aldenexia-lightfall/">Aldenexia: Lightfall</a></li>
-            <li><a href="/world/">The world of Aldenexia</a></li>
-            <li><a href="/books/">Books</a></li>
-          </ul>
-          <ul>
-            <li><h4>Studio</h4></li>
-            <li><a href="/press/">Press kit</a></li>
-            <li><a href="/about/">About</a></li>
-            <li><a href="/contact/">Contact</a></li>
-            {site.links.discord && <li><a href={site.links.discord} rel="noopener">Discord</a></li>}
-            <li><a href="/privacy/">Privacy</a></li>
-          </ul>
+          <nav aria-labelledby="foot-games">
+            <h2 id="foot-games">Games</h2>
+            <ul>
+              <li><a href="/games/heroes-of-lumora/">Heroes of Lumora</a></li>
+              <li><a href="/games/aldenexia-lightfall/">Aldenexia: Lightfall</a></li>
+              <li><a href="/world/">The world of Aldenexia</a></li>
+              <li><a href="/books/">Books</a></li>
+            </ul>
+          </nav>
+          <nav aria-labelledby="foot-studio">
+            <h2 id="foot-studio">Studio</h2>
+            <ul>
+              <li><a href="/press/">Press kit</a></li>
+              <li><a href="/about/">About</a></li>
+              <li><a href="/contact/">Contact</a></li>
+              <li><a href="/privacy/">Privacy</a></li>
+            </ul>
+          </nav>
+          <nav aria-labelledby="foot-follow">
+            <h2 id="foot-follow">Follow</h2>
+            <ul>
+              {site.links.discord && <li><a href={site.links.discord} rel="noopener">Discord</a></li>}
+              {site.links.youtube && <li><a href={site.links.youtube} rel="noopener">YouTube</a></li>}
+              {site.links.x && <li><a href={site.links.x} rel="noopener">X</a></li>}
+              {site.links.facebook && <li><a href={site.links.facebook} rel="noopener">Facebook</a></li>}
+              {site.links.itchHol && <li><a href="https://tenchijin.itch.io/" rel="noopener">itch.io</a></li>}
+            </ul>
+          </nav>
         </div>
         <p class="legal">© {year} {site.name}. All rights reserved.</p>
       </div>
