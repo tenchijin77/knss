@@ -24,7 +24,7 @@ const org = {
   url: site.url,
   logo: `${site.url}/icon-192.png`,
   sameAs: [site.links.discord, site.links.youtube, site.links.x, site.links.facebook, "https://tenchijin.itch.io/"].filter(Boolean),
-  founder: { "@type": "Person", name: "Ross" },
+  founder: { "@type": "Person", name: "Ross Wilkinson" },
   email: site.email,
 };
 const ld = [org, ...(jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [])];

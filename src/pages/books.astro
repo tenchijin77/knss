@@ -16,7 +16,7 @@ const ld = books.filter((b) => b.status === "available").map((b) => ({
   "@type": "Book",
   name: b.title,
   ...(b.subtitle ? { alternativeHeadline: b.subtitle } : {}),
-  author: { "@type": "Person", name: "Ross" },
+  author: { "@type": "Person", name: "Ross Wilkinson" },
   publisher: { "@id": `${site.url}/#org` },
   url: b.url,
   ...(coverUrls[b.slug] ? { image: coverUrls[b.slug] } : {}),
