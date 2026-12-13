@@ -4,8 +4,7 @@ export const site = {
   url: "https://kuronekosamastudios.com",
   description:
     "Kuro Neko Sama Studios is an indie game and book studio: Heroes of Lumora, Aldenexia: Lightfall and Zen Divers.",
-  // Temporary: studio mail goes to NCT until a kuronekosamastudios.com mailbox exists.
-  email: "info@nctlv.org",
+  email: "info@kuronekosamastudios.com",
   // Fill these in when the pages exist; empty = "coming soon" buttons.
   links: {
     steamHol: "",
