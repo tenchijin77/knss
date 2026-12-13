@@ -1,18 +1,25 @@
 ---
 import Base from "../layouts/Base.astro";
-import { Image } from "astro:assets";
+import { Image, getImage } from "astro:assets";
 import { books } from "../data/books";
 import { site } from "../data/site";
 import cover from "../assets/brand/zen-divers-book-cover.jpg";
 import lostArt from "../assets/brand/lost-art-cover.jpg";
 
 const covers: Record<string, ImageMetadata> = { "zen-divers": cover, "the-lost-art-of-being-an-asshole": lostArt };
+const coverUrls: Record<string, string> = {};
+for (const [slug, img] of Object.entries(covers)) {
+  coverUrls[slug] = new URL((await getImage({ src: img, width: 600, format: "jpg" })).src, site.url).href;
+}
 const ld = books.filter((b) => b.status === "available").map((b) => ({
   "@context": "https://schema.org",
   "@type": "Book",
   name: b.title,
+  ...(b.subtitle ? { alternativeHeadline: b.subtitle } : {}),
+  author: { "@type": "Person", name: "Ross" },
   publisher: { "@id": `${site.url}/#org` },
   url: b.url,
+  ...(coverUrls[b.slug] ? { image: coverUrls[b.slug] } : {}),
 }));
 ---
 <Base title="Books" description="Books from Kuro Neko Sama Studios, including Zen Divers, a field guide to advanced scuba skills." jsonLd={ld}>

@@ -1,7 +1,7 @@
 ---
 import Base from "../../layouts/Base.astro";
 import { site } from "../../data/site";
-import { Image } from "astro:assets";
+import { Image, getImage } from "astro:assets";
 import heroImg from "../../assets/alden/gold_dragon_sunspire_peaks_wide.jpg";
 import act1 from "../../assets/alden/storm_giants_isle_of_lost_souls.jpg";
 import act2 from "../../assets/alden/gale_wyvern_stormbreak_highlands.jpg";
@@ -32,6 +32,8 @@ const pillars = [
   ["Three ways it can end", "Light, Dark, or Unsworn. Where the world ends up depends on who you stood with and what you did."],
   ["Play together", "A persistent server you can share with friends, with companions who carry the story alongside you."],
 ];
+// 1200x630 share card cut from existing art.
+const og = await getImage({ src: act1, width: 1200, height: 630, fit: "cover", format: "jpg", quality: 85 });
 const ld = {
   "@context": "https://schema.org",
   "@type": "VideoGame",
@@ -41,11 +43,13 @@ const ld = {
   genre: ["RPG", "Fantasy"],
   playMode: ["MultiPlayer", "CoOp"],
   author: { "@id": `${site.url}/#org` },
+  image: new URL(og.src, site.url).href,
 };
 ---
 <Base
   title="Aldenexia: Lightfall, Fantasy RPG"
   description="Aldenexia: Lightfall is a multiplayer fantasy RPG in development: a persistent world built for exploration, choices with lasting consequences and three endings."
+  ogImage={og.src}
   jsonLd={ld}
 >
   <section class="hero">
