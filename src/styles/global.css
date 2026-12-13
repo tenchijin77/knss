@@ -208,3 +208,10 @@ section.tight { padding: 52px 0; }
 .prose ul { padding-left: 1.2em; }
 .prose li { margin-bottom: .4em; }
 @media (max-width: 600px) { .scroll { font-size: 1.05rem; padding: 8px 22px; } }
+
+/* Reduced motion: no smooth scroll, no animated hovers, no lifts or zooms. */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+  a:hover, a:hover img, .btn:hover, .scroll:hover, .card:hover, a:hover .frame img { transform: none !important; }
+}
