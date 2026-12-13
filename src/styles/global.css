@@ -58,11 +58,9 @@ p { margin: 0 0 1em; max-width: 68ch; }
 .skip { position: absolute; left: -999px; }
 .skip:focus { left: 12px; top: 12px; z-index: 99; background: var(--panel); padding: 8px 12px; }
 
-.eyebrow {
-  font-family: var(--body); font-weight: 700; font-size: .76rem;
-  letter-spacing: .24em; text-transform: uppercase; color: var(--cy); margin-bottom: .8em; display: block;
-}
-.eyebrow.mg { color: var(--mg); }
+/* Small label above a heading, only where it carries information. Sentence case, no tracking. */
+.label { font-family: var(--body); font-weight: 700; font-size: .95rem; color: var(--cy); margin-bottom: .5em; display: block; }
+.label.mg { color: var(--mg); }
 .muted { color: var(--muted); }
 .lede { font-size: 1.2rem; color: var(--muted); }
 
