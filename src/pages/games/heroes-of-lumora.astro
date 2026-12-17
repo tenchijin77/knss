@@ -67,7 +67,7 @@ const ld = {
   url: `${site.url}/games/heroes-of-lumora/`,
   description: "A medieval fantasy bullet-hell: defend the town of Lumora through a 30-minute siege, or take five heroes into six endless zones.",
   genre: ["Bullet hell", "Action roguelike", "Survivors-like"],
-  gamePlatform: ["PC", "Linux", "Android"],
+  gamePlatform: ["PC", "macOS", "Linux", "Android"],
   playMode: "SinglePlayer",
   author: { "@id": `${site.url}/#org` },
   publisher: { "@id": `${site.url}/#org` },
@@ -84,7 +84,7 @@ const ld = {
     <Image src={hero} alt="" class="hero-bg" widths={[1280, 1920, 2880]} sizes="100vw" loading="eager" fetchpriority="high" />
     <div class="hero-fade"></div>
     <div class="wrap hero-inner">
-      <div class="tags"><span class="tag cy">Bullet hell</span><span class="tag">Action roguelike</span><span class="tag">Windows · Linux · Android</span></div>
+      <div class="tags"><span class="tag cy">Bullet hell</span><span class="tag">Action roguelike</span><span class="tag">Windows · Mac · Linux · Android</span></div>
       <h1 class="sr">Heroes of Lumora</h1>
       <Image src={logo} alt="" widths={[560, 1100]} sizes="min(520px, 82vw)" class="logo-art" loading="eager" />
       <p class="lede">Hold the line in a medieval fantasy bullet-hell. Defend the town of Lumora and evacuate its people through a 30-minute siege, or take five heroes into six endless zones. Every level-up is a choice, every zone ends with a boss, and something ancient is waking beneath the walls.</p>
@@ -150,7 +150,7 @@ const ld = {
         <h3>Details</h3>
         <dl>
           <dt>Developer</dt><dd>{site.name} (solo developer)</dd>
-          <dt>Platforms</dt><dd>Windows 10+ (64-bit), Linux / SteamOS, Android</dd>
+          <dt>Platforms</dt><dd>Windows 10+ (64-bit), macOS, Linux / SteamOS, Android</dd>
           <dt>Engine</dt><dd>Godot 4</dd>
           <dt>Players</dt><dd>Single-player</dd>
           <dt>Languages</dt><dd>English</dd>
@@ -159,7 +159,7 @@ const ld = {
       </div>
       <div>
         <h3>Play it now</h3>
-        <p class="muted">The free demo is on itch.io for Windows, Linux and Android: the Woodstalker, Lumora Outskirts up to Grukk the Ogre Warlord and beyond, and the opening of the Siege. We'll put the Steam page up as soon as Steamworks verification is done.</p>
+        <p class="muted">The free demo is on itch.io for Windows, Mac, Linux and Android: the Woodstalker, Lumora Outskirts up to Grukk the Ogre Warlord and beyond, and the opening of the Siege. We'll put the Steam page up as soon as Steamworks verification is done.</p>
         <StoreButtons />
         {site.links.discord && <p class="muted">Found a bug or a great build? <a href={site.links.discord} rel="noopener">Come tell us on Discord</a>.</p>}
       </div>
